@@ -25,8 +25,9 @@ Node >= 26, pnpm >= 12.
 pnpm install
 ```
 
-Installing from inside the `project_fviz` development overlay needs
-`--ignore-workspace`, or pnpm walks up and writes the parent's lockfile:
+If this repo is checked out inside an outer pnpm workspace — a local
+development overlay that links the sibling repos side by side — installing
+needs `--ignore-workspace`, or pnpm walks up and writes that outer lockfile:
 
 ```sh
 pnpm install --ignore-workspace
@@ -37,7 +38,7 @@ install ends with `ERR_PNPM_IGNORED_BUILDS` for esbuild **even though the
 settings that allow it are right there in the file**. The install itself
 completed; the error is local noise. CI checks out this repo alone, where the
 file is read and the install is clean. Confirm a change to it the way CI will
-by copying the repo outside the overlay and running
+by copying the repo somewhere it stands alone and running
 `pnpm install --frozen-lockfile` there.
 
 ## Build and test commands
