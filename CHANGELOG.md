@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/formulavize/cli-formulavize/compare/v1.0.0...v1.0.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **ci:** add npm publish ci and trigger initial publish ([#5](https://github.com/formulavize/cli-formulavize/issues/5)) ([fc03c23](https://github.com/formulavize/cli-formulavize/commit/fc03c23b6880d00c60b0bf3384bf26a43105ef55))
+
 ## 1.0.0 (2026-12-02)
 
 
