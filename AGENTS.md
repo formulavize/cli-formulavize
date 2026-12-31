@@ -88,9 +88,9 @@ because this is the caller that reaches it.
 Nothing the CLI imports needs it: `./headless` and `./meta` carry no component.
 That is only installable because both renderer packages declare `vue` as an
 **optional** peer, which they do from **1.0.1** onward — which is why their
-ranges here are `^1.0.1` and not `^1.0.0`. Loosening either range back would
-make npm pull the whole Vue runtime into a terminal-only install (measured: 52
-packages instead of 29 for the cytoscape renderer).
+ranges here must never drop below `^1.0.1`. Loosening either range to
+`^1.0.0` would make npm pull the whole Vue runtime into a terminal-only install
+(measured: 52 packages instead of 29 for the cytoscape renderer).
 
 ## Architecture
 
