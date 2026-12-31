@@ -1,5 +1,7 @@
 # @formulavize/cli-formulavize
 
+[![npm version](https://img.shields.io/npm/v/@formulavize/cli-formulavize)](https://www.npmjs.com/package/@formulavize/cli-formulavize)
+
 The command line renderer for
 [formulavize](https://github.com/formulavize/editor-formulavize).
 It compiles a `.fiz` recipe and writes the drawing to a file, with no browser
